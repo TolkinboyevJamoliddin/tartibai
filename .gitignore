@@ -1,0 +1,9 @@
+.venv/
+.voice-model/
+.voice-model*.zip
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+.env
+.env.*
